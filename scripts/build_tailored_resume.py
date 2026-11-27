@@ -33,7 +33,7 @@ VARIANTS = {
         "location": "Malappuram, Kerala, India (open to remote and relocation)",
         "summary": (
             "Junior full stack developer with six production apps shipped at ENKE Consulting since April 2026 and "
-            "118 merged pull requests across Flutter, React Native, and Next.js codebases. Flutter is my main stack: "
+            "144 merged pull requests across Flutter, React Native, and Next.js codebases. Flutter is my main stack: "
             "point-of-sale, delivery, and customer ordering apps with payments, bilingual interfaces, and regression "
             "tests. I also build the other layers, with Next.js storefronts at work and a Node.js, Express, and "
             "PostgreSQL backend for my own marketplace project, and I ship complete flows with the loading, empty, "
@@ -67,7 +67,7 @@ LINKS = [
 # Each project: (title line, [bullets], optional (label, url) link)
 SHIPPED = [
     (
-        "EPOSMOB  |  Flutter point of sale  |  86 merged PRs since July 2026",
+        "EPOSMOB  |  Flutter point of sale  |  104 merged PRs since July 2026",
         [
             "Consolidated 25+ list and report screens onto one shared listing UI with validated Excel export "
             "that fetches every page and rejects duplicate or incomplete results.",
@@ -98,7 +98,7 @@ SHIPPED = [
     (
         "CloudPOS and Juice World  |  Next.js storefronts",
         [
-            "Delivered tenant-aware Stripe and Razorpay checkout, eight theme packs, a QR table menu, and an English/Arabic "
+            "Delivered tenant-aware Stripe, Razorpay, and Tap checkout, eleven theme packs, a QR table menu, and an English/Arabic "
             "right-to-left storefront with ISR and SEO metadata.",
         ],
         None,

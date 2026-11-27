@@ -33,7 +33,7 @@ export const skills = [
     appliedIn: "Payments, location & authentication",
     projectId: 6,
     summary: "API integration, payment gateways, location services, authentication, and notifications.",
-    items: ["REST APIs", "Authentication", "Razorpay", "Stripe", "Google Maps", "Firebase Cloud Messaging", "Algolia"],
+    items: ["REST APIs", "Authentication", "Razorpay", "Stripe", "Tap Payments", "Google Maps", "Firebase Cloud Messaging", "Algolia"],
   },
   {
     category: "Engineering Tools",
