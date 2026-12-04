@@ -33,7 +33,7 @@ VARIANTS = {
         "location": "Malappuram, Kerala, India (open to remote and relocation)",
         "summary": (
             "Junior full stack developer with six production apps shipped at ENKE Consulting since April 2026 and "
-            "144 merged pull requests across Flutter, React Native, and Next.js codebases. Flutter is my main stack: "
+            "154 merged pull requests across Flutter, React Native, and Next.js codebases. Flutter is my main stack: "
             "point-of-sale, delivery, and customer ordering apps with payments, bilingual interfaces, and regression "
             "tests. I also build the other layers, with Next.js storefronts at work and a Node.js, Express, and "
             "PostgreSQL backend for my own marketplace project, and I ship complete flows with the loading, empty, "
@@ -67,13 +67,13 @@ LINKS = [
 # Each project: (title line, [bullets], optional (label, url) link)
 SHIPPED = [
     (
-        "EPOSMOB  |  Flutter point of sale  |  104 merged PRs since July 2026",
+        "EPOSMOB  |  Flutter point of sale  |  105 merged PRs since July 2026",
         [
-            "Consolidated 25+ list and report screens onto one shared listing UI with validated Excel export "
+            "Refactored 25+ list and report screens onto one shared listing UI with validated Excel export "
             "that fetches every page and rejects duplicate or incomplete results.",
-            "Cut client-reported restaurant order lag from 7-8 s to 2-4 s per action by removing fixed waits and "
-            "duplicate order-list downloads; built Day Close with cash-denomination validation and bilingual "
-            "English/Arabic receipts and PDF invoices.",
+            "More than halved client-reported restaurant order lag (7-8 s to 2-4 s per action) by removing fixed "
+            "waits and duplicate order-list downloads; built Day Close with cash-denomination validation and "
+            "bilingual English/Arabic receipts and PDF invoices.",
         ],
         ("EPOSMOB case study", "https://muhammed-mubashir-portfolio.netlify.app/#project-5"),
     ),
@@ -82,8 +82,8 @@ SHIPPED = [
         [
             "Integrated Razorpay checkout with correct confirmation states, plus optional and mandatory "
             "update prompts and a maintenance mode; cut order-history API calls from six to two by reusing responses.",
-            "Implemented independent pagination and date filters per delivery stage, fixed OTP and endless-loading "
-            "failures, and traced missing orders to a server timezone mismatch with the backend team.",
+            "Integrated Meta App Events for ad attribution on Android and iOS, firing purchase events only after "
+            "server-confirmed payment; traced missing orders to a server timezone mismatch with the backend team.",
         ],
         ("Ganvin case study", "https://muhammed-mubashir-portfolio.netlify.app/#project-6"),
     ),
@@ -98,8 +98,8 @@ SHIPPED = [
     (
         "CloudPOS and Juice World  |  Next.js storefronts",
         [
-            "Delivered tenant-aware Stripe, Razorpay, and Tap checkout, eleven theme packs, a QR table menu, and an English/Arabic "
-            "right-to-left storefront with ISR and SEO metadata.",
+            "Integrated three payment gateways (Stripe, Razorpay, and Tap hosted checkout with pay-again recovery) "
+            "across eleven theme packs; built a QR table menu and closed a cross-site login vulnerability.",
         ],
         None,
     ),
